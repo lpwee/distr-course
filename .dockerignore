@@ -1,0 +1,13 @@
+.git/
+.gitignore
+.dockerignore
+*.log
+.env*
+.venv/
+__pycache__/
+*.pyc
+test_results/
+provided_tests/
+guidelines/
+tests/
+*.md
