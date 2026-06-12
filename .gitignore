@@ -1,0 +1,7 @@
+.venv
+__pycache__
+test_results
+node_modules/
+*.log
+.env*
+.DS_Store
